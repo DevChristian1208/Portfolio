@@ -167,7 +167,7 @@ export default function MyProjects() {
             Meine Projekte
           </h2>
           <p className="mt-3 text-slate-700">
-              Diese Projekte sind in meiner Weiterbildung entstanden und wachsen seitdem weiter: Ich baue neue Features ein, überarbeite das Design und verbessere Details. Was gebaut wird, entscheide ich selbst. Ich teste, suche Fehler und bringe alles selbst online. Als Hilfsmittel nutze ich dabei unter anderem KI-Tools.
+              Diese Projekte sind in meiner Weiterbildung entstanden und wachsen seitdem weiter. Neue Ideen setze ich eigenständig um: Ich entwickle Features, überarbeite das Design und verbessere Details. Dabei arbeite ich auch mit KI-Unterstützung. Anschließend teste ich alles, behebe Fehler und bringe die Projekte selbst online.
           </p>
         </div>
 
